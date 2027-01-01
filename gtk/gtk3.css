@@ -1,0 +1,22 @@
+/* PixelBoy — cosy retro palette for GTK3 apps (on top of Yaru) */
+@define-color theme_bg_color #fbe9d7;
+@define-color theme_fg_color #1d2b53;
+@define-color theme_base_color #fff6ec;
+@define-color theme_text_color #1d2b53;
+@define-color theme_selected_bg_color #1d2b53;
+@define-color theme_selected_fg_color #fff1e8;
+
+window, .background, dialog { background-color: #fbe9d7; color: #1d2b53; }
+headerbar, .titlebar { background: #fbe9d7; color: #1d2b53; border-radius: 0; box-shadow: inset 0 -2px #1d2b53; border: none; }
+textview text, treeview.view, .view, iconview, list, row { background-color: #fff6ec; color: #1d2b53; }
+.sidebar, placessidebar, stacksidebar, placessidebar list { background-color: #f6dcc3; color: #1d2b53; }
+button, entry, menu, .menu, popover, .popover, tooltip, scrollbar slider { border-radius: 0; }
+entry { box-shadow: inset 0 0 0 1px #e2c3a6; background: #fff6ec; color: #1d2b53; border: none; }
+entry:focus { box-shadow: inset 0 0 0 2px #1d2b53; }
+menu, .menu, popover, .popover { background-color: #fff6ec; color: #1d2b53; }
+*:selected, selection, .view:selected, row:selected { background-color: #1d2b53; color: #fff1e8; }
+scrollbar slider { background-color: rgba(29,43,83,0.45); }
+tooltip, tooltip.background { background-color: #1d2b53; color: #fff1e8; }
+
+/* keep the desktop-icons window transparent so the wallpaper shows */
+window.desktopwindow, window.desktopwindow.background, .desktopwindow { background: transparent; background-color: transparent; box-shadow: none; }

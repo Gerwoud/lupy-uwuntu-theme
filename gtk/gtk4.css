@@ -1,0 +1,87 @@
+/* PixelBoy — cosy retro palette for GTK4 / libadwaita apps */
+@define-color pb_ink #1d2b53;      /* text, outlines */
+@define-color pb_plum #1d2b53;     /* selection: same navy as the bars */
+@define-color pb_base #fff6ec;     /* content */
+@define-color pb_bg #fbe9d7;       /* window, headers */
+@define-color pb_side #f6dcc3;     /* sidebar */
+@define-color pb_line #e2c3a6;     /* separators */
+@define-color pb_accent #ff004d;
+
+@define-color accent_color @pb_plum;
+@define-color accent_bg_color @pb_plum;
+@define-color accent_fg_color #fff1e8;
+@define-color destructive_color @pb_accent;
+@define-color destructive_bg_color @pb_accent;
+@define-color destructive_fg_color #fff1e8;
+@define-color success_color #008751;
+@define-color warning_color #ab5236;
+@define-color error_color @pb_accent;
+
+@define-color window_bg_color @pb_bg;
+@define-color window_fg_color @pb_ink;
+@define-color view_bg_color @pb_base;
+@define-color view_fg_color @pb_ink;
+@define-color headerbar_bg_color @pb_bg;
+@define-color headerbar_fg_color @pb_ink;
+@define-color headerbar_backdrop_color @pb_bg;
+@define-color headerbar_border_color @pb_ink;
+@define-color headerbar_shade_color @pb_line;
+@define-color sidebar_bg_color @pb_side;
+@define-color sidebar_fg_color @pb_ink;
+@define-color sidebar_backdrop_color @pb_side;
+@define-color sidebar_border_color @pb_line;
+@define-color secondary_sidebar_bg_color @pb_side;
+@define-color secondary_sidebar_fg_color @pb_ink;
+@define-color card_bg_color @pb_base;
+@define-color card_fg_color @pb_ink;
+@define-color dialog_bg_color @pb_bg;
+@define-color dialog_fg_color @pb_ink;
+@define-color popover_bg_color @pb_base;
+@define-color popover_fg_color @pb_ink;
+@define-color thumbnail_bg_color @pb_side;
+@define-color thumbnail_fg_color @pb_ink;
+@define-color shade_color rgba(29,43,83,0.12);
+@define-color scrollbar_outline_color transparent;
+
+/* everything square */
+* { border-radius: 0; -gtk-icon-style: regular; }
+windowcontrols button, windowcontrols button image { border-radius: 0; }
+
+/* header: one flat bar with a 2px ink line underneath */
+headerbar, .top-bar { box-shadow: inset 0 -2px @pb_ink; }
+headerbar button, headerbar entry { box-shadow: none; }
+
+/* path bar / search: soft flat fields */
+entry, .linked > button, .path-bar button, .nautilus-path-bar button {
+  background-color: @pb_base;
+  box-shadow: inset 0 0 0 1px @pb_line;
+}
+entry:focus-within { box-shadow: inset 0 0 0 2px @pb_ink; }
+
+/* list/column headers: no boxes, just a thin line */
+columnview > header > row > button, columnview header button, treeview header button {
+  background: transparent; box-shadow: none; border: none;
+  color: alpha(@pb_ink, 0.6); font-weight: bold;
+}
+columnview > header { box-shadow: inset 0 -1px @pb_line; }
+
+/* raised pixel buttons only for primary actions */
+button.suggested-action, button.destructive-action, button.pill, dialog button:not(.flat) {
+  box-shadow: inset 0 0 0 2px @pb_ink, 3px 3px 0 @pb_ink;
+}
+button.suggested-action:active, button.destructive-action:active, button.pill:active {
+  box-shadow: inset 0 0 0 2px @pb_ink;
+}
+
+/* selection */
+.navigation-sidebar > row:selected, row:selected, *:selected, selection {
+  background-color: @pb_plum; color: #fff1e8;
+}
+.navigation-sidebar > row:selected image { color: #fff1e8; }
+
+popover > contents, .card { box-shadow: 0 0 0 2px @pb_ink, 4px 4px 0 alpha(@pb_ink, 0.35); }
+scrollbar slider { background-color: alpha(@pb_ink, 0.45); min-width: 6px; }
+tooltip > * , tooltip.background { background-color: @pb_ink; color: #fff1e8; }
+
+/* keep the desktop-icons window transparent so the wallpaper shows */
+window.desktopwindow, window.desktopwindow.background, .desktopwindow { background: transparent; background-color: transparent; box-shadow: none; }

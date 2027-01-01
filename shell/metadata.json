@@ -1,0 +1,7 @@
+{
+  "uuid": "pixelboy-shell@local",
+  "name": "PixelBoy Shell",
+  "description": "Pixel-art styling for the top bar, menus and dock (stylesheet only).",
+  "shell-version": ["46"],
+  "version": 1
+}

@@ -1,0 +1,91 @@
+/* PixelBoy shell: navy pixel top bar, cream square menus, square dock */
+
+/* ---- top bar ---- */
+#panel {
+  background-color: #1d2b53;
+  font-family: "Pixelify Sans";
+  font-weight: normal;
+  box-shadow: inset 0 -3px 0 #000000;
+}
+#panel .panel-button,
+#panel .panel-button.clock-display .clock {
+  border-radius: 0;
+  color: #fff1e8;
+  font-weight: normal;
+}
+#panel .panel-button:hover, #panel .panel-button:focus,
+#panel .panel-button.clock-display:hover .clock, #panel .panel-button.clock-display:focus .clock {
+  box-shadow: inset 0 0 0 100px #34497f;
+}
+#panel .panel-button:active, #panel .panel-button:checked,
+#panel .panel-button.clock-display:active .clock, #panel .panel-button.clock-display:checked .clock {
+  box-shadow: inset 0 0 0 100px #ffccaa;
+  color: #1d2b53;
+}
+#panel .panel-button .system-status-icon { color: #fff1e8; }
+#panel .panel-button:checked .system-status-icon { color: #1d2b53; }
+#panel .workspace-dot { border-radius: 0; background-color: #fff1e8; }
+#panel .clock { font-family: "Pixelify Sans"; }
+
+/* ---- popup menus, calendar, quick settings ---- */
+.popup-menu-content, .candidate-popup-content, .quick-settings {
+  background-color: #fff6ec;
+  color: #1d2b53;
+  border-radius: 0;
+  border: 2px solid #1d2b53;
+  box-shadow: 4px 4px 0 rgba(29, 43, 83, 0.45);
+  font-family: "Pixelify Sans";
+}
+.popup-menu-item, .popup-sub-menu .popup-menu-item { border-radius: 0; color: #1d2b53; }
+.popup-menu-item:hover, .popup-menu-item:focus, .popup-menu-item:active {
+  background-color: #1d2b53; color: #fff1e8;
+}
+.popup-separator-menu-item .popup-separator-menu-item-separator { background-color: #e2c3a6; }
+.popup-sub-menu { background-color: #fbe9d7; border-radius: 0; }
+
+.quick-toggle, .quick-menu-toggle .quick-toggle, .quick-menu-toggle .quick-toggle-arrow,
+.quick-settings .icon-button, .quick-settings .button, .quick-toggle-menu {
+  border-radius: 0;
+  background-color: #f6dcc3;
+  color: #1d2b53;
+}
+.quick-toggle:hover, .quick-settings .icon-button:hover { background-color: #e2c3a6; }
+.quick-toggle:checked, .quick-menu-toggle .quick-toggle-arrow:checked,
+.quick-toggle:checked:hover, .quick-menu-toggle .quick-toggle-arrow:checked:hover {
+  background-color: #1d2b53; color: #fff1e8;
+}
+.quick-toggle-menu { border: 2px solid #1d2b53; }
+.quick-settings .slider { -barlevel-active-background-color: #1d2b53; -barlevel-background-color: #e2c3a6; }
+
+.calendar, .datemenu-today-button, .events-button, .world-clocks-button, .weather-button,
+.message, .message-list-placeholder, .calendar .calendar-day, .calendar-day-base {
+  border-radius: 0;
+}
+.calendar, .events-button, .world-clocks-button, .weather-button, .message {
+  background-color: #fbe9d7; color: #1d2b53;
+}
+.datemenu-today-button .date-label, .datemenu-today-button .day-label,
+.message-title, .message-body, .calendar .calendar-day { color: #1d2b53; }
+.calendar .calendar-day.calendar-today { background-color: #1d2b53; color: #fff1e8; }
+.calendar .calendar-day:hover { background-color: #e2c3a6; }
+
+/* ---- dock ---- */
+#dashtodockContainer .dash-background {
+  border-radius: 0;
+  border: 2px solid #000000;
+  box-shadow: inset 0 2px 0 #34497f;          /* raised pixel edge on top */
+}
+#dashtodockContainer .dash-item-container .overview-icon,
+#dashtodockContainer .show-apps .overview-icon,
+#dashtodockContainer .app-well-app .overview-icon { border-radius: 0; }
+#dashtodockContainer .show-apps .overview-icon { color: #fff1e8; }
+#dashtodockContainer .dash-item-container .overview-icon:hover { background-color: rgba(255, 241, 232, 0.18); }
+
+/* ---- overview search & app grid ---- */
+.search-entry, StEntry.search-entry {
+  border-radius: 0; background-color: #fff6ec; color: #1d2b53;
+  border: 2px solid #1d2b53; font-family: "Pixelify Sans";
+}
+.app-well-app .overview-icon, .overview-tile, .app-folder, .grid-search-result { border-radius: 0; }
+.app-folder-dialog { border-radius: 0; border: 2px solid #1d2b53; }
+.osd-window, .switcher-list, .workspace-switcher { border-radius: 0; }
